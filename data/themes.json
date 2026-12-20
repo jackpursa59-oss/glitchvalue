@@ -1,0 +1,29 @@
+[
+  {
+    "id": "theme_1797773990140",
+    "name": "Mega Neon Rainbow",
+    "description": "A dazzling animated rainbow theme inspired by mega neon pets with vibrant shifting colors.",
+    "animation": "rainbow",
+    "is_public": true,
+    "created_date": "2026-12-20T13:39:50.140Z",
+    "colors": {
+      "background": "190 35% 7%",
+      "foreground": "0 0% 98%",
+      "card": "190 30% 11%",
+      "card-foreground": "0 0% 98%",
+      "popover": "190 30% 11%",
+      "popover-foreground": "0 0% 98%",
+      "primary": "190 85% 56%",
+      "primary-foreground": "222 47% 8%",
+      "secondary": "190 24% 16%",
+      "secondary-foreground": "0 0% 98%",
+      "muted": "190 20% 18%",
+      "muted-foreground": "215 20% 72%",
+      "accent": "190 75% 52%",
+      "accent-foreground": "0 0% 98%",
+      "border": "190 25% 22%",
+      "input": "190 25% 22%",
+      "ring": "190 85% 56%"
+    }
+  }
+]
